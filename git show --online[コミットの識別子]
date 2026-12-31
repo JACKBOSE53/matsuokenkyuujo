@@ -1,0 +1,20 @@
+[33mcommit 84a47c68baecbf293a8ee22f031ea6a1503108e0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: 027d020 3421edf
+Author: JACKBOSE53 <jackbose53@gmail.com>
+Date:   Thu Dec 31 16:23:12 2026 +0900
+
+    Merge pull request #1 from JACKBOSE53/pre_day1/add-learnig-record
+    
+    preday1
+
+[33mcommit 3421edf5aef1624a3a4c450d44587d73bfe4e687[m[33m ([m[1;31morigin/pre_day1/add-learnig-record[m[33m, [m[1;32mpre_day1/add-learnig-record[m[33m)[m
+Author: JACKBOSE53 <jackbose53@gmail.com>
+Date:   Thu Dec 31 07:13:11 2026 +0000
+
+    preday1
+
+[33mcommit 027d0202059a710582cdc17ec9c69853eac36b72[m
+Author: JACKBOSE53 <jackbose53@gmail.com>
+Date:   Thu Dec 31 15:55:53 2026 +0900
+
+    Initial commit
